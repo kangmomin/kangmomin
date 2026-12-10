@@ -16,7 +16,6 @@
 - 🤖 요즘 가장 큰 관심사는 **AI 에이전트로 개발 흐름 자동화하기**. Claude Code / Codex 플러그인을 직접 만들고, 매일 그걸로 일해요
 - ⚙️ 주력은 **Go 백엔드**. 필요하면 TypeScript, Python, Kotlin 까지 가리지 않아요
 - 🏁 F1 을 좋아해서 F1 관련 도구도 종종 만들어요
-- 🎮 남는 시간엔 Godot 으로 게임 프로토타입을 만들어요
 
 ## 🛠 Tech Stack
 
@@ -38,7 +37,6 @@
 
 **Exploring**
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
 ## 📊 GitHub Stats
