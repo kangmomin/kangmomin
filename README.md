@@ -60,9 +60,6 @@
 | --- | --- | --- |
 | **[harness-plugins](https://github.com/kangmomin/harness-plugins)** | 백엔드·프론트엔드 개발 흐름(Spec → 구현 → 리뷰 → PR)을 자동화하는 Claude Code 플러그인 모음 | Python |
 | **[claude-code-codex-mods](https://github.com/kangmomin/claude-code-codex-mods)** | Claude Code 에서 Codex 구독 모델을 쓰게 해주는 Mods 도우미 | JavaScript |
-| **[cpm](https://github.com/kangmomin/cpm)** | Codex 플러그인 매니저 | JavaScript |
-| **[minmo-engine](https://github.com/kangmomin/minmo-engine)** | Claude Code 와 Gemini 를 묶는 개인용 오케스트레이터 | Python |
-| **[gemini-mcp](https://github.com/kangmomin/gemini-mcp)** | Gemini 를 MCP 서버로 연결 | TypeScript |
 
 ### 🧩 사이드 프로젝트
 
