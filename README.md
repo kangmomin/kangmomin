@@ -15,7 +15,6 @@
 - 🏢 지금은 **[@Post-Math](https://github.com/Post-Math)** 에서 일해요 — AI로 수학 콘텐츠 생성을 자동화하는 SaaS
 - 🤖 요즘 가장 큰 관심사는 **AI 에이전트로 개발 흐름 자동화하기**. Claude Code / Codex 플러그인을 직접 만들고, 매일 그걸로 일해요
 - ⚙️ 주력은 **Go 백엔드**. 필요하면 TypeScript, Python, Kotlin 까지 가리지 않아요
-- 🧪 최근엔 **Rust** 로 SQLite 호환 DB 엔진을 만들면서 공부하는 중
 - 🏁 F1 을 좋아해서 F1 관련 도구도 종종 만들어요
 - 🎮 남는 시간엔 Godot 으로 게임 프로토타입을 만들어요
 
