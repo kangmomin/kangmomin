@@ -66,10 +66,10 @@
 | 프로젝트 | 설명 | 기술 |
 | --- | --- | --- |
 | **[quicknote](https://github.com/kangmomin/quicknote)** | 켜자마자 바로 적는 가벼운 Windows 마크다운 노트 앱 | Tauri · TS |
-| **[frc.engineer](https://github.com/kangmomin/frc.engineer)** | pitwall | Go |
+| **[minmo-cli](https://github.com/kangmomin/minmo-cli)** | GitHub 조직 › 레포 › 이슈를 트리로 보고, 이슈를 열면 브랜치·worktree 준비부터 터미널·커밋·PR·메모까지 한 화면에서 처리하는 개인 개발 워크플로우 도구 | Go · Tauri · TS |
+| **[package-watcher](https://github.com/kangmomin/package-watcher)** | GitHub 조직의 레포를 주기적으로 스캔해 블랙리스트 패키지·CVE 취약점이 의존성에 들어왔는지 감시하고 메일로 알림. npm·Go·PyPI·Cargo 등 10개 생태계 지원, 대시보드·REST API·MCP 서버 제공 | TS · Docker |
+| **[frc.engineer](https://github.com/kangmomin/frc.engineer)** | F1 게임 텔레메트리(UDP)를 실시간으로 받아 레이스를 분석하는 **pitwall** 플랫폼. 데스크탑 앱 **Minmo Driver Pack** 으로 셋업 관리와 데이터 전송을 함께 처리 | Go · TS · Electron |
 | **[f1-25-parser](https://github.com/kangmomin/f1-25-parser)** | F1 25 게임 텔레메트리 파서 | Java |
-| **[echelon](https://github.com/kangmomin/echelon)** | 제대 지휘 현대전 RTT 프로토타입 | Godot · C# |
-| **[artex-korea](https://github.com/kangmomin/artex-korea)** | ARTEX 한국어 현지화 및 포팅 | Go |
 
 ## 🏆 Activities
 
