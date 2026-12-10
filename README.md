@@ -43,12 +43,12 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kangmomin&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kangmomin&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kangmomin&theme=tokyonight" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kangmomin&theme=tokyonight" />
 
 <img src="https://streak-stats.demolab.com?user=kangmomin&hide_border=true&theme=tokyonight" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kangmomin&theme=tokyo-night&hide_border=true&area=true" />
+<img width="100%" src="https://ghchart.rshah.org/kangmomin" />
 
 </div>
 
